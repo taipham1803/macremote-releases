@@ -2,84 +2,137 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RemoteDyy Support</title>
-<meta name="description" content="RemoteDyy: control the music on your Mac from your phone. Setup, troubleshooting and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RemoteDyy – Remote for Mac</title>
+<meta name="description" content="Control the music on your Mac from your iPhone: Apple Music, Spotify, YouTube and more, over Wi‑Fi, Bluetooth or the Internet. End‑to‑end encrypted, no account.">
+<meta name="theme-color" content="#05060d">
+<meta name="apple-itunes-app" content="app-id=6838060154">
+<link rel="icon" type="image/png" href="assets/icon-256.png">
+<link rel="apple-touch-icon" href="assets/icon-256.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RemoteDyy – Remote for Mac">
+<meta property="og:description" content="Your Mac’s music, in your pocket. Apple Music, Spotify and YouTube over Wi‑Fi, Bluetooth or the Internet.">
+<meta property="og:image" content="https://taipham1803.github.io/macremote-releases/assets/og.jpg">
+<meta property="og:url" content="https://taipham1803.github.io/macremote-releases/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RemoteDyy – Remote for Mac","operatingSystem":"iOS, macOS","applicationCategory":"UtilitiesApplication",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://apps.apple.com/app/remotedyy-remote-for-mac/id6838060154"}
+</script>
 </head>
 <body>
-<main>
-<header>
-  <a class="brand" href="./">RemoteDyy</a>
-  <nav><a href="./">Support</a><a href="privacy/">Privacy Policy</a></nav>
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<header class="nav">
+  <a class="brand" href="./"><img src="assets/icon-256.png" alt="" width="32" height="32">RemoteDyy</a>
+  <nav>
+    <a href="#features" data-i18n="nav.features">Features</a>
+    <a href="#how" data-i18n="nav.how">How it works</a>
+    <a href="#support" data-i18n="nav.support">Support</a>
+    <button class="lang" id="lang" type="button" aria-label="Language">VI</button>
+  </nav>
 </header>
 
-<h1>RemoteDyy – Remote for Mac</h1>
-<p>Control the music playing on your Mac (Apple Music, Spotify, YouTube in your browser, or any player through the media keys) from your phone, over Wi‑Fi, Bluetooth or the Internet.</p>
-<a class="lang" href="#vi">Tiếng Việt ↓</a>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker"><span class="dot"></span><span data-i18n="hero.kicker">Free for iPhone · Mac companion app</span></p>
+    <h1 data-i18n-html="hero.title">Your Mac’s music,<br><em>in your pocket.</em></h1>
+    <p class="lead" data-i18n="hero.lead">Play, pause, skip, set the volume and browse your library from the couch, the kitchen or the other side of town. Apple Music, Spotify, YouTube and more.</p>
+    <div class="ctas">
+      <a class="badge" href="https://apps.apple.com/app/remotedyy-remote-for-mac/id6838060154" aria-label="Download on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store" height="54"></a>
+      <a class="btn" id="dmg" href="https://github.com/taipham1803/macremote-releases/releases/latest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 17.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b data-i18n="hero.mac">Get the Mac app</b><small id="dmg-meta" data-i18n="hero.macmeta">Free · macOS 14 or later</small></span>
+      </a>
+    </div>
+    <ul class="ticks">
+      <li data-i18n="hero.t1">End‑to‑end encrypted</li>
+      <li data-i18n="hero.t2">No account</li>
+      <li data-i18n="hero.t3">No servers in between</li>
+    </ul>
+  </div>
+  <div class="hero-media">
+    <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/hero-poster.jpg">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <button class="sound" id="sound" type="button" aria-label="Sound on">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path id="sound-x" d="M16 9.5l5 5m0-5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path id="sound-w" d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden/></svg>
+    </button>
+  </div>
+</section>
 
-<h2>Get started</h2>
-<ol>
-  <li>Download the free Mac agent: <a href="https://github.com/taipham1803/macremote-releases/releases/latest">latest release</a> (macOS 14 or later). Open the DMG and drag Mac Remote to Applications.</li>
-  <li>Open it. Its setup guide asks for the permissions it needs, and a PIN and a QR code appear in the menu bar.</li>
-  <li>Open RemoteDyy on your phone, choose your Mac and pair with the PIN or the QR code.</li>
-</ol>
+<section class="players" aria-label="Works with">
+  <p data-i18n="players.title">Works with the players on your Mac</p>
+  <ul>
+    <li>Apple Music</li><li>Spotify</li><li data-i18n="players.yt">YouTube in Chrome, Safari, Arc, Brave, Edge</li><li data-i18n="players.keys">Any app via media keys</li>
+  </ul>
+</section>
 
-<h2>Troubleshooting</h2>
-<h3>The app keeps looking for my Mac</h3>
-<ul>
-  <li>Phone and Mac must be on the same Wi‑Fi network (or use Bluetooth).</li>
-  <li>On the Mac: System Settings › Privacy &amp; Security › Local Network, turn on Mac Remote, then quit and reopen it.</li>
-  <li>On the phone: Settings › RemoteDyy, turn on Local Network and Bluetooth.</li>
-  <li>Only one copy of Mac Remote should be running on the Mac.</li>
-</ul>
-<h3>Control over the Internet doesn’t connect</h3>
-<ul>
-  <li>Turn on the “Internet” switch in Mac Remote’s menu, then connect once over Wi‑Fi or Bluetooth so the phone learns the address.</li>
-  <li>After the Mac restarts, connect once more over Wi‑Fi or Bluetooth.</li>
-  <li>The Mac must be awake and Mac Remote running.</li>
-</ul>
-<h3>A player doesn’t respond</h3>
-<p>On the Mac, open Mac Remote’s menu and click “Allow…” next to the app (Music, Spotify or your browser), or check System Settings › Privacy &amp; Security › Automation.</p>
-<h3>Uninstall</h3>
-<p>Open Mac Remote’s menu, Settings, and click “Uninstall”. It removes the app, its settings and permissions.</p>
+<section id="features" class="features">
+  <h2 data-i18n-html="features.title">Everything you reach for,<br><em>without getting up.</em></h2>
+  <div class="grid">
+    <article><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="#fff"/></svg></div><h3 data-i18n="f.play.t">Play, skip, repeat</h3><p data-i18n="f.play.d">Big, fast controls with cover art and the song that’s playing, updated live from your Mac.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 17.5V6.2l11-2.4v11.3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="6.5" cy="17.6" r="2.9" fill="#fff"/><circle cx="17.5" cy="15.2" r="2.9" fill="#fff"/></svg></div><h3 data-i18n="f.lib.t">Your Apple Music library</h3><p data-i18n="f.lib.d">Browse and search songs and playlists, play a whole playlist, create and edit playlists from your phone.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 10.5h3l4.5-4v11l-4.5-4H3z" fill="#fff"/><path d="M14.5 9a4.5 4.5 0 0 1 0 6M17 6.5a8 8 0 0 1 0 11" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div><h3 data-i18n="f.vol.t">Mac volume</h3><p data-i18n="f.vol.d">A smooth slider for the Mac’s volume, or use your phone’s volume buttons when sync is on.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1z" fill="#fff"/></svg></div><h3 data-i18n="f.timer.t">Sleep timer</h3><p data-i18n="f.timer.d">Fall asleep to music: the volume fades out, playback stops and the volume is restored. It runs on the Mac, so it works with your phone locked.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#fff" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z" fill="none" stroke="#fff" stroke-width="2"/></svg></div><h3 data-i18n="f.net.t">Wi‑Fi, Bluetooth or Internet</h3><p data-i18n="f.net.d">At home over Wi‑Fi or Bluetooth, away over 4G with one switch on the Mac. It picks the best path and switches without dropping.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M9 15.5h6" stroke="#fff" stroke-width="2"/></svg></div><h3 data-i18n="f.lock.t">Lock Screen & Control Center</h3><p data-i18n="f.lock.d">A Live Activity with play/pause and skip on the Lock Screen and Dynamic Island, plus Control Center buttons.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.6" fill="none" stroke="#fff" stroke-width="2"/><path d="M8 10.5V7.6a4 4 0 0 1 8 0v2.9" fill="none" stroke="#fff" stroke-width="2"/></svg></div><h3 data-i18n="f.macl.t">Lock your Mac</h3><p data-i18n="f.macl.d">Walked away? Lock the Mac, or lock it and turn off the display, from your phone. Music keeps playing.</p></article>
+    <article><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2.8l7.6 3v5.6c0 4.6-3.2 8.4-7.6 9.8-4.4-1.4-7.6-5.2-7.6-9.8V5.8z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M8.6 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></div><h3 data-i18n="f.sec.t">Private by design</h3><p data-i18n="f.sec.d">Your phone talks to your Mac directly, end‑to‑end encrypted (X25519 + ChaCha20‑Poly1305). No account, no tracking.</p></article>
+  </div>
+</section>
 
-<h2>Contact</h2>
-<p>Questions, bugs or ideas: <a href="mailto:taipham1803@gmail.com">taipham1803@gmail.com</a></p>
+<section class="gallery" aria-label="Screenshots">
+  <div class="strip" id="strip"></div>
+</section>
 
-<h1 id="vi" style="margin-top:64px">Hỗ trợ</h1>
-<p>Điều khiển nhạc đang phát trên Mac (Apple Music, Spotify, YouTube trong trình duyệt, hoặc mọi trình phát qua phím media) bằng điện thoại, qua Wi‑Fi, Bluetooth hoặc Internet.</p>
+<section id="how" class="how">
+  <h2 data-i18n-html="how.title">Set up in<br><em>under a minute.</em></h2>
+  <ol>
+    <li><span>1</span><div><h3 data-i18n="how.1t">Install the free Mac app</h3><p data-i18n-html="how.1d">Download <a class="dmg-link" href="https://github.com/taipham1803/macremote-releases/releases/latest">Mac Remote</a> (macOS 14 or later), open the DMG and drag it to Applications. Signed and notarized by Apple, and it updates itself.</p></div></li>
+    <li><span>2</span><div><h3 data-i18n="how.2t">Allow what it needs</h3><p data-i18n="how.2d">The setup guide explains each permission (Local Network, Bluetooth, control of your music apps) and asks macOS for you.</p></div></li>
+    <li><span>3</span><div><h3 data-i18n="how.3t">Pair your iPhone</h3><p data-i18n-html="how.3d">Open <a href="https://apps.apple.com/app/remotedyy-remote-for-mac/id6838060154">RemoteDyy</a>, pick your Mac and scan the QR code or type the PIN from the menu bar. Done.</p></div></li>
+  </ol>
+</section>
 
-<h2>Bắt đầu</h2>
-<ol>
-  <li>Tải agent miễn phí cho Mac: <a href="https://github.com/taipham1803/macremote-releases/releases/latest">bản mới nhất</a> (macOS 14 trở lên). Mở file DMG và kéo Mac Remote vào Applications.</li>
-  <li>Mở agent. Hướng dẫn cài đặt sẽ xin các quyền cần thiết, và mã PIN cùng mã QR hiện trên thanh menu.</li>
-  <li>Mở RemoteDyy trên điện thoại, chọn Mac và ghép nối bằng mã PIN hoặc mã QR.</li>
-</ol>
+<section id="support" class="support">
+  <h2 data-i18n-html="support.title">Support</h2>
+  <div class="faq">
+    <details><summary data-i18n="q1">The app keeps looking for my Mac</summary><div data-i18n-html="a1"><ul>
+      <li>Phone and Mac must be on the same Wi‑Fi network (or use Bluetooth).</li>
+      <li>On the Mac: System Settings › Privacy &amp; Security › Local Network, turn on Mac Remote, then quit and reopen it.</li>
+      <li>On the phone: Settings › RemoteDyy, turn on Local Network and Bluetooth.</li>
+      <li>Only one copy of Mac Remote should be running on the Mac.</li></ul></div></details>
+    <details><summary data-i18n="q2">Control over the Internet doesn’t connect</summary><div data-i18n-html="a2"><ul>
+      <li>Turn on the “Internet” switch in Mac Remote’s menu, then connect once over Wi‑Fi or Bluetooth so the phone learns the address.</li>
+      <li>After the Mac restarts, connect once more over Wi‑Fi or Bluetooth.</li>
+      <li>The Mac must be awake and Mac Remote running.</li></ul></div></details>
+    <details><summary data-i18n="q3">A player doesn’t respond</summary><div data-i18n-html="a3"><p>On the Mac, open Mac Remote’s menu and click “Allow…” next to the app (Music, Spotify or your browser), or check System Settings › Privacy &amp; Security › Automation. For YouTube, turn on “Allow JavaScript from Apple Events” (Chrome/Arc: View › Developer; Safari: Develop menu).</p></div></details>
+    <details><summary data-i18n="q4">Is it really private?</summary><div data-i18n-html="a4"><p>Yes. The phone connects straight to your Mac and every message is end‑to‑end encrypted. Pairing pins your Mac’s key, PINs work once, and pairing is refused over the Internet. See the <a href="privacy/">Privacy Policy</a>.</p></div></details>
+    <details><summary data-i18n="q5">Uninstall</summary><div data-i18n-html="a5"><p>Open Mac Remote’s menu, Settings, and click “Uninstall”. It removes the app, its settings and permissions.</p></div></details>
+  </div>
+  <p class="contact"><span data-i18n="support.contact">Questions, bugs or ideas?</span> <a href="mailto:taipham1803@gmail.com">taipham1803@gmail.com</a></p>
+</section>
 
-<h2>Khắc phục sự cố</h2>
-<h3>App cứ tìm mãi không thấy Mac</h3>
-<ul>
-  <li>Điện thoại và Mac phải cùng mạng Wi‑Fi (hoặc dùng Bluetooth).</li>
-  <li>Trên Mac: System Settings › Privacy &amp; Security › Local Network, bật Mac Remote, rồi thoát và mở lại agent.</li>
-  <li>Trên điện thoại: Cài đặt › RemoteDyy, bật Mạng cục bộ và Bluetooth.</li>
-  <li>Trên Mac chỉ nên chạy một bản Mac Remote.</li>
-</ul>
-<h3>Không kết nối được qua Internet</h3>
-<ul>
-  <li>Bật công tắc “Internet” trong menu của agent, rồi kết nối một lần qua Wi‑Fi hoặc Bluetooth để điện thoại nhận địa chỉ.</li>
-  <li>Sau khi Mac khởi động lại, kết nối lại một lần qua Wi‑Fi hoặc Bluetooth.</li>
-  <li>Mac phải đang thức và Mac Remote đang chạy.</li>
-</ul>
-<h3>Một trình phát không phản hồi</h3>
-<p>Trên Mac, mở menu của Mac Remote và bấm “Allow…” cạnh app đó (Music, Spotify hoặc trình duyệt), hoặc kiểm tra System Settings › Privacy &amp; Security › Automation.</p>
-<h3>Gỡ cài đặt</h3>
-<p>Mở menu của Mac Remote, phần Settings, bấm “Uninstall”. Agent sẽ xoá app, cài đặt và các quyền đã cấp.</p>
-
-<h2>Liên hệ</h2>
-<p>Câu hỏi, lỗi hay góp ý: <a href="mailto:taipham1803@gmail.com">taipham1803@gmail.com</a></p>
-
-<footer>© 2026 Tai Pham · <a href="privacy/">Privacy Policy</a></footer>
+<section class="cta-end">
+  <img src="assets/icon-256.png" alt="" width="96" height="96">
+  <h2 data-i18n-html="end.title">Take control of your Mac’s music.</h2>
+  <div class="ctas center">
+    <a class="badge" href="https://apps.apple.com/app/remotedyy-remote-for-mac/id6838060154"><img src="assets/app-store-badge.svg" alt="Download on the App Store" height="54"></a>
+    <a class="btn dmg-link" href="https://github.com/taipham1803/macremote-releases/releases/latest"><span><b data-i18n="hero.mac">Get the Mac app</b><small data-i18n="hero.macmeta">Free · macOS 14 or later</small></span></a>
+  </div>
+</section>
 </main>
+
+<footer>
+  <span>© 2026 Tai Pham</span>
+  <a href="privacy/" data-i18n="foot.privacy">Privacy Policy</a>
+  <a href="https://github.com/taipham1803/macremote-releases/releases" data-i18n="foot.releases">Mac releases</a>
+  <a href="mailto:taipham1803@gmail.com" data-i18n="foot.contact">Contact</a>
+</footer>
+
+<script src="app.js"></script>
 </body>
 </html>
